@@ -1,0 +1,27 @@
+INVOICE
+
+Invoice Number: INV-001
+Date: 26-03-2026
+
+Seller:
+ABC Logistics Pvt Ltd
+Chennai, Tamil Nadu
+
+Buyer:
+XYZ Traders
+Bangalore, Karnataka
+
+Goods Details:
+Product: Electronics
+Quantity: 10 Units
+Price per Unit: ₹5000
+
+Total Amount: ₹50,000
+
+Transport Details:
+From: Chennai
+To: Bangalore
+Vehicle No: TN01AB1234
+
+Signature:
+Authorized Signatory

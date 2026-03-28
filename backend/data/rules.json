@@ -1,0 +1,4 @@
+{
+  "Chennai-Bangalore": ["Invoice", "EWayBill"],
+  "Chennai-Kochi": ["Invoice", "EWayBill", "Permit"]
+}
